@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Вариант 10 — CRUD Пользователи</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 720px;
+        margin: 24px auto;
+        padding: 0 16px;
+      }
+      .extra-block {
+        background: #f4f6f8;
+        padding: 12px;
+        border-radius: 6px;
+        margin-bottom: 16px;
+      }
+      form {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 16px;
+      }
+      input[type="text"],
+      input[type="email"] {
+        flex: 1;
+        padding: 8px 10px;
+        font-size: 15px;
+      }
+      button {
+        padding: 8px 12px;
+        cursor: pointer;
+      }
+      .status {
+        margin-bottom: 12px;
+        color: #555;
+      }
+      .error {
+        color: #c0392b;
+      }
+      .item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        padding: 12px;
+        margin-bottom: 8px;
+      }
+      .user-info {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .actions {
+        display: flex;
+        gap: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="extraBlock" class="extra-block">Загрузка дополнительной информации...</div>
+
+    <form id="userForm">
+      <input id="nameInput" type="text" placeholder="Имя пользователя..." required />
+      <input id="emailInput" type="email" placeholder="Email..." required />
+      <button id="submitBtn" type="submit">Добавить</button>
+    </form>
+
+    <div id="status" class="status">Загрузка пользователей...</div>
+    <div id="list"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
